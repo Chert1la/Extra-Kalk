@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <title>Kalkulator Baiuk66718</title>
+    <link rel="stylesheet" href="./styleDB.css" />
+  </head>
+  <body onload="startKalkulatorDB66718()">
+    <header id="page_headerDB66718">Denys Baiuk 66718</header>
+
+    <section id="kalkulatorDB66718">
+      <h3>Kalkulator</h3>
+      <input type="number" id="liczba1DB66718" />
+      <span id="kalkulatorSelectDB66718">
+        <select id="selectOperatorDB66718"></select>
+      </span>
+      <input type="number" id="liczba2DB66718" />
+      <button onclick="obliczDB66718()">=</button>
+      <input type="number" id="wynikDB66718" readonly />
+      <br /><label id="errorDB66718"></label> <br /><button
+        onclick="doOperatorowDB66718()"
+      >
+        zmień operatory
+      </button>
+      <button onclick="doHistoriiDB66718()">zobacz historię obliczeń</button>
+    </section>
+
+    <section id="operatoryDB66718">
+      <h3>Dodaj usuń operator</h3>
+      <label>Usuń dodaj operator:</label>
+      <span id="usunSelectDB66718"></span>
+      <button onclick="usunOperatorDB66718()">Usuń operator</button>
+      <br />
+      <label>Dodaj operator:</label>
+      <select id="selectAddOperatorDB66718"></select>
+      <button onclick="dodajOperatorDB66718()">Dodaj operator</button>
+      <br /><br /><button onclick="doKalkulatoraDB66718()">
+        wróć do kalkulatora
+      </button>
+      <button onclick="doHistoriiDB66718()">zobacz historię obliczeń</button>
+    </section>
+
+    <section id="memoryDB66718">
+      <h3>Pamięć obliczeń</h3>
+      <table id="memoryObliczeniaDB66718"></table>
+      <br /><br /><button onclick="doKalkulatoraDB66718()">
+        wróć do kalkulatora
+      </button>
+      <button onclick="doOperatorowDB66718()">zmień operatory</button>
+    </section>
+
+    <footer id="page_footerDB66718">Uczelnia</footer>
+    <script src="./scriptDB.js"></script>
+  </body>
+</html>
